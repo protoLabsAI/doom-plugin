@@ -1,6 +1,6 @@
 id: doom
 name: DOOM
-version: 0.2.1
+version: 0.2.2
 description: >-
   But can it run DOOM? Yes. A console view that runs the shareware DOOM (Episode 1)
   in the operator's browser via a **WebAssembly Chocolate Doom** engine (no DOS layer) — the
@@ -22,6 +22,15 @@ min_protoagent_version: "0.27.0"
 # on-theme icon from the plugin-view allowlist.
 views:
   - { id: panel, label: "DOOM", icon: Target, path: /plugins/doom/panel }
+
+# The page loads these with plain <script>/fetch requests, which carry no token. Without
+# this list a host with a password opens the page and then refuses the game itself.
+# Static, vendored files only.
+public_paths:
+  - /plugins/doom/boot.js
+  - /plugins/doom/websockets-doom.js
+  - /plugins/doom/websockets-doom.wasm
+  - /plugins/doom/doom1.wad
 
 # Declarative only (surfaced for review). The `can_you_play_doom` tool drives the
 # console to the DOOM view via `registry.navigate("panel")` (ADR 0044 plugin-driven

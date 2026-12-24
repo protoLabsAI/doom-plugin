@@ -12,10 +12,6 @@ served same-origin — no external runtime, no network egress. See `wasm/NOTICE.
 attribution + license (GPL-2.0). The `can_you_play_doom` tool answers the question and opens
 the view via plugin-driven navigation (ADR 0044).
 
-> **The game does not load on a host with an auth token.** The panel page opens,
-> but the host refuses the engine and the WAD with `401`: only the page path is
-> exempt from auth. DOOM runs on a host with no auth token set.
-
 ## Install
 
 ```bash
