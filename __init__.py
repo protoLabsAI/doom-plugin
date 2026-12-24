@@ -1,8 +1,8 @@
 """doom — but can it run DOOM? Yes.
 
 It contributes a **DOOM panel** view that runs the shareware DOOM (Episode 1) in the
-operator's browser via a **WebAssembly prboom** engine (no DOS layer). The engine
-(`wasm/websockets-doom.{js,wasm}`, GPL prboom) and the freely-redistributable shareware
+operator's browser via a **WebAssembly Chocolate Doom** engine (no DOS layer). The engine
+(`wasm/websockets-doom.{js,wasm}`, GPL Chocolate Doom) and the freely-redistributable shareware
 `doom1.wad` are self-hosted by the plugin and served same-origin — no external runtime.
 
 Plus the `can_you_play_doom` tool, which answers the question and opens the view (ADR
