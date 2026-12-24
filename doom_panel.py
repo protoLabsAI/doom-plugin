@@ -1,7 +1,7 @@
-"""DOOM console panel — runs shareware DOOM in-browser via a WASM prboom build.
+"""DOOM console panel — runs shareware DOOM in-browser via a WASM Chocolate Doom build.
 
 No DOS layer, no DOSBox: the engine (vendored ``wasm/websockets-doom.{js,wasm}`` — GPL
-prboom compiled to WebAssembly, github.com/cloudflare/doom-wasm) loads the shareware
+Chocolate Doom compiled to WebAssembly, github.com/cloudflare/doom-wasm) loads the shareware
 ``doom1.wad`` directly and renders to a ``<canvas>``. ``wasm/boot.js`` runs it
 single-player. Everything is self-hosted and served same-origin under ``/plugins/doom``
 (ADR 0026), so there's no cross-origin fetch and no external runtime.

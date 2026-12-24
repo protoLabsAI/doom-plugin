@@ -7,8 +7,7 @@ description: >-
   operator plays in-panel with the keyboard. The engine (GPL Chocolate Doom compiled to WASM,
   github.com/cloudflare/doom-wasm) and the freely-redistributable id Software shareware
   `doom1.wad` are **self-hosted** by the plugin and served same-origin — no external
-  runtime, no network. The game does not load on a host with an auth
-  token set (the engine and WAD are refused with 401). The `can_you_play_doom` tool answers the question and opens the
+  runtime, no network. The `can_you_play_doom` tool answers the question and opens the
   view (plugin-driven navigation, ADR 0044).
 
   Ships DISABLED; enable with `plugins: { enabled: [doom] }`.

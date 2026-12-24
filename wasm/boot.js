@@ -1,10 +1,10 @@
-// Single-player boot for the prboom WASM engine (websockets-doom.js — GPL prboom
+// Single-player boot for the Chocolate Doom WASM engine (websockets-doom.js — GPL Chocolate Doom
 // compiled to WebAssembly, github.com/cloudflare/doom-wasm). The engine reads
-// window.Module; we preload the shareware WAD into its in-memory FS and run prboom
+// window.Module; we preload the shareware WAD into its in-memory FS and run Chocolate Doom
 // windowed. The reference's multiplayer/websocket path is dropped — this is pure
 // single-player, no network, no DOS layer.
 window.Module = {
-  // prboom args: shareware IWAD, windowed, skip the startup GUI, music off (SFX stay).
+  // Chocolate Doom args: shareware IWAD, windowed, skip the startup GUI, music off (SFX stay).
   arguments: ["-iwad", "doom1.wad", "-window", "-nogui", "-nomusic"],
 
   // Fetch the WAD (same-origin, served by the plugin) into the engine FS before main.
